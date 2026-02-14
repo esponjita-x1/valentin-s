@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle, #2b0a14, #0b0205);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+.card {
+    border: 3px solid #ff4d8d;
+    padding: 30px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 0 20px #ff4d8d;
+    position: relative;
+}
+
+h1 {
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(255, 77, 141, 0.6);
+    color: #ff6fa8;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.envelope {
+    margin: 0 auto 24px auto;
+    width: 200px;
+    height: 130px;
+    background: linear-gradient(135deg, #b30059, #ff4d8d);
+    margin: 0 auto 20px;
+    position: relative;
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255, 77, 141, 0.6);
+}
+
+.letter {
+    width: 160px;
+    height: 100px;
+    background: #fff0f6;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #b30059;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    text-align: center;
+}
+
+.message {
+    font-style: italic;
+    margin: 15px 0;
+}
+
+.signature {
+    font-size: 13px;
+    color: #ff99c8;
+}
+
+.countdown {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #ff99c8;
+}
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 10px #ff4d8d;
+    }
+
+    50% {
+        box-shadow: 0 0 35px #ff4d8d;
+    }
+
+    100% {
+        box-shadow: 0 0 10px #ff4d8d;
+    }
+}
+
+.card {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes salir {
+    from {
+        top: 20px;
+    }
+
+    to {
+        top: -40px;
+
+    }
+}
+
+.letter {
+    animation: salir 1.5s ease-out forwards;
+}
+
+@keyframes pulse {
+  0% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.03); }
+  100% { transform: translateX(-50%) scale(1); }
+}
+
+.letter {
+  animation: salir 1.2s ease-out forwards, pulse 3s ease-in-out infinite;
+}
